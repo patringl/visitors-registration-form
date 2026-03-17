@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Guest Monitoring System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Visitors Log Form</h1>
+
+  <div class="form-grid">
+    <input type="text" id="name" placeholder="Complete Name">
+    <input type="text" id="company" placeholder="Company">
+    <input type="date" id="date">
+    <input type="time" id="timeIn">
+    <input type="text" id="unit" placeholder="Unit No.">
+    <input type="time" id="timeOut">
+    <input type="text" id="purpose" placeholder="Purpose">
+  </div>
+
+  <div class="signature-box">
+    <p>Signature:</p>
+    <canvas id="signature"></canvas>
+    <button class="clear-btn" onclick="clearSignature()">Clear Signature</button>
+    <button class="reset-btn" onclick="resetForm()">Reset Form</button>
+  </div>
+
+  <button class="submit-btn" onclick="submitForm()">Submit Record</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

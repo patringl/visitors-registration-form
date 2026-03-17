@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  margin: 0;
+  padding: 10px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: #3be706;
+  padding: 50px;
+  border-radius: 10px;
+  margin: auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #1e3c72;
+  font-size: clamp(20px, 4vw, 28px);
+}
+
+/* GRID FORM */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* FULL WIDTH INPUTS ON SMALL SCREENS */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* INPUT STYLE */
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: clamp(14px, 2.5vw, 16px);
+  width: 100%;
+}
+
+/* SIGNATURE */
+.signature-box {
+  margin-top: 15px;
+}
+
+canvas {
+  width: 100%;
+  height: 200px;
+  border: 2px dashed #2a5298;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+/* BUTTONS */
+button {
+  width: 50%;
+  padding: 12px;
+  font-size: clamp(14px, 2.5vw, 16px);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* SUBMIT */
+.submit-btn {
+  margin-top: 15px;
+  background: #2a5298;
+  color: white;
+  width: 61%;
+}
+
+.submit-btn:hover {
+  background: #1e3c72;
+}
+
+/* RESET */
+.reset-btn {
+  margin-top: 10px;
+  background: #95a5a6;
+  color: white;
+  width: 30%;
+}
+
+.reset-btn:hover {
+  background: #7f8c8d;
+}
+
+/* CLEAR SIGNATURE */
+.clear-btn {
+  margin-top: 5px;
+  background: #e74c3c;
+  color: white;
+  width: 30%;
+}
+
+.clear-btn:hover {
+  background: #c0392b;
+}
